@@ -1,0 +1,14 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "A classic snake game built with TypeScript",
+  "main": "dist/snake.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx http-server ."
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
